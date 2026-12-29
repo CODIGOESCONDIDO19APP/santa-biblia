@@ -1,0 +1,2 @@
+944fcb413a488f453dd2715f4d5e27f4458146ff617e947c46455baf4c9d31cd  SantaBiblia-Android.apk
+89afd85a87a54d001d0b89b48d225b1984394c8dedaa73289e7331f8f4a38909  SantaBiblia-Windows.exe
